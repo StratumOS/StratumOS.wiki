@@ -16,14 +16,17 @@ _syntax:_
 ***
 
 ### ⭐️ Live streaming
-`busy LIVE start` • `busy LIVE stop` • `busy LIVE status`
-* by default, live stream DISPLAY :0 to 1st portal from `user_db.portals` DB table
+`busy LIVE start|stop|status`
+ * by default, live stream DISPLAY :0 to 1st portal from `user_db.portals` DB table
 
-`busy LIVE start --socket 'url' -d ':0'`
- * socket = eg.  'rtmp://live-api-s.facebook.com:80/rtmp/109xxx' -d[display]
+`busy LIVE start [--socket 'url' -d ':0']`
+ * socket = eg.  'rtmp://live-api-s.facebook.com:80/rtmp/109xxx' -d [:display]
 
 `busy LIVE stop`
 * stops all live channels and delete from portal
+
+`busy LIVE status`
+* show all live channels
 ***
 
 ### ⭐️ Cron
