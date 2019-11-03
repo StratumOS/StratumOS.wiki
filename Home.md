@@ -1,9 +1,9 @@
 # Stratum OS wiki
 
-1. [Live streaming](https://github.com/system66/stratumos/wiki/_new#%EF%B8%8F-live-streaming)
-2. [Cron](https://github.com/system66/stratumos/wiki/_new#%EF%B8%8F-cron)
-3. [Database](https://github.com/system66/stratumos/wiki/_new#%EF%B8%8F-database)
-4. [Copyrights](https://github.com/system66/stratumos/wiki/_new#--copyrights)
+1. [Live streaming](https://github.com/StratumOS/StratumOS/wiki/_home#%EF%B8%8F-live-streaming)
+2. [Cron](https://github.com/StratumOS/StratumOS/wiki/_home#%EF%B8%8F-cron)
+3. [Database](https://github.com/StratumOS/StratumOS/wiki/_home#%EF%B8%8F-database)
+4. [Copyrights](https://github.com/StratumOS/StratumOS/wiki/_home#--copyrights)
 * Elo
 * Kolo
 
@@ -42,6 +42,3 @@ _syntax:_
 > examples:\
 `busy DB --show fb_groups`
 ***
-
-### 📚  Copyrights
-All rights reserved [System 66](https://github.com/system66) :copyright:
