@@ -1,9 +1,9 @@
 # Stratum OS wiki
 
-1. [Live streaming](https://github.com/StratumOS/StratumOS/wiki/_home#%EF%B8%8F-live-streaming)
-2. [Cron](https://github.com/StratumOS/StratumOS/wiki/_home#%EF%B8%8F-cron)
-3. [Database](https://github.com/StratumOS/StratumOS/wiki/_home#%EF%B8%8F-database)
-4. [Copyrights](https://github.com/StratumOS/StratumOS/wiki/_home#--copyrights)
+1. [Live streaming](https://github.com/StratumOS/StratumOS/wiki/_Home#%EF%B8%8F-live-streaming)
+2. [Cron](https://github.com/StratumOS/StratumOS/wiki/_Home#%EF%B8%8F-cron)
+3. [Database](https://github.com/StratumOS/StratumOS/wiki/_Home#%EF%B8%8F-database)
+4. [Copyrights](https://github.com/StratumOS/StratumOS/wiki/_Home.md#--copyrights)
 * Elo
 * Kolo
 
