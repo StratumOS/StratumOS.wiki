@@ -6,9 +6,9 @@
 3. What StratumOS has got?
 4. [Main goals](#Main)
 5. Installation
-6. Setup  
-7.1. Genesis
-  2. Source
+6. Setup
+7. Genesis  
+  7.2. Source
 8. Developers guide
  - Basic Syntax
  - Avanced syntax
