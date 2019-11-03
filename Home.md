@@ -6,7 +6,7 @@
 3. What StratumOS has got?
 4. [Main goals](#Main)
 5. Installation
-6. Setup
+6. Setup  
 7.1. Genesis
   2. Source
 8. Developers guide
@@ -26,7 +26,7 @@
 * a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
 * safe, ie. all sensitive data are encrypted and stored locally,
 * safe, behind firewall with default SSL and SSH authentication enabled for internet connection,
-* open source with General GNU license,
+* open source under [Apache v.2](https://github.com/StratumOS/StratumOS/blob/master/LICENSE) license,
 * controlled via Internet webpage, smartphone and tablet app,
 * accessed behind firewall without open ports,
 * Plug&Play, designed to be easy to use and get started (ie. runs without complicated setup and installation for standard user),
