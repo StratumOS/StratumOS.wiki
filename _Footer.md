@@ -1,0 +1,1 @@
+[StratumOS](https://github.com/StratumOS) opensource code under [Apache v.2 license](https://github.com/StratumOS/StratumOS/blob/master/LICENSE) :white_check_mark: :copyright: Copyright [StratumOS](https://github.com/StratumOS) :registered:
