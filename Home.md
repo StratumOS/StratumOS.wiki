@@ -55,13 +55,6 @@
 * full support for automatic processes
 * full support for high standard encrypted internet connection,
 
-| User | ---> | StratumOS | ---> | Linux |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-
-
-
 ┌―――┐   ┌――┐         ┌―――――┐  
 │ User  │---│  UI   │----│ StratumOS │  
 └⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
@@ -69,7 +62,7 @@
 # 5. Installation  
 * Download from [website]
 ``` bash
-wget stratumos.com/install.sh && chmod +x ./install.sh && ./install.sh
+wget stratumos.com/stratum && chmod +x ./stratum && ./stratum --init
 ```
 * Run locally and connect remotely,
 * For more detailed information see the wiki,
@@ -289,6 +282,20 @@ stratum [place:action:what] [--parameter:value] ['/path/file'] ['/path/file2'] [
 ``` sh
 st action:place -p :99
 ```
+[🔝 back to top](#table-of-content)
 
----
+# Commands
+| command | place | action-  | StratumOS | Linux | busy4.me | description |
+| --- | ---: | :- | :---: | :---: | :---: | --- |
+| stratum | stratum | :update | ✅ | - | - |
+| --- | xterm | :htop | ✅ | - | - | run and show htop in xterm |
+| --- | --- | --- | --- | --- |
+| busy | --- | --- | --- | --- |
+| --- | DB | --create | --- | --- |
+| --- | -''- | --delete | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+---  
+
 [🔝 back to top](#table-of-content)
