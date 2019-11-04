@@ -66,10 +66,37 @@
 │ User  │---│  UI   │----│ StratumOS │  
 └⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
 ⭐️
-# Installation  
+# 5. Installation  
 * Download from [website]
+``` bash
+wget stratumos.com/install.sh && chmod +x ./install.sh && ./install.sh
+```
 * Run locally and connect remotely,
 * For more detailed information see the wiki,
+
+
+During installation:  
+- script: __install.sh__ (trigger installation process)
+  - install _screen_ program
+  - create and run _stratum-watchdog_ service
+  - create user _admin_ (for admin purpose)
+  - download and run _init-0_
+  - download and run in screen background _init-1_
+  - optionally download and run _init-2_
+
+
+- script: __init-0__ (remove unnecessary things)
+ - create logfile _stratumos.log_
+ - remove standard linux packages, vim, manpages etc.
+ - create user _busyman_ (executive user)  
+ - remove apt _sources.list_ and create with Debian Jessie main
+ - tune linux standard functions
+ - install ssh-server
+
+
+- script: __init-1__ ()
+ - create user _admin_ (for admin purpose)  
+
 
 ### Deploy the StratumOS
 There are a few options for deploying the Stratum OS in your project
