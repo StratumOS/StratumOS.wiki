@@ -37,13 +37,13 @@ busy DB --create all #create all tables
 ```
 ---
 🍇 busy4.me, search all groups and save in fb_friends table  
-needs: logged fb account in browser
+Needs: X, browser, logged fb account in browser
 ``` shell
 busy DB --update-data fb_friends --save-my-friends
 ```
 ---
-🍇 busy4.me, search all friends and save in fb_friends table  
-needs: logged fb account in browser
+🍇 busy4.me, search all groups with specific "key word" and save in table fb_groups  
+Needs: X, browser, logged fb account in browser
 ``` shell
 busy DB --update-data fb_groups --key key_word
 ```
@@ -52,8 +52,25 @@ EXAMPLES
 busy DB --update-data fb_groups --key chicago
 # scratch and save in table "fb_groups" all groups with word "chicago"
 ```
+---
+🍇 busy4.me, search all groups with random "key word" from table, and save in table fb_groups  
+Needs: X, browser, logged fb account in browser
+``` shell
+busy DB --update-data fb_groups --key-random [table]
+```
+---
+🍇 busy4.me, collect info from groups: privacy, members number, name of group, admins.  
+Needs: X, browser, logged fb account in browser
+``` shell
+busy DB --update-data fb_groups --collect-info|-ci [--loop]
+```
+---
+🍇 busy4.me, save groups from user profile.  
+Needs: X, browser, logged fb account in browser
+``` shell
+busy DB --update-data fb_groups --save-my-groups
 
-
+```
 
 
 | command | place:action | StratumOS | Linux | busy4.me | description |
