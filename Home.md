@@ -90,7 +90,6 @@ During installation:
 - script: __init-1__ ()
  - create user _admin_ (for admin purpose)  
 
-
 ### Deploy the StratumOS
 There are a few options for deploying the Stratum OS in your project
 1. As Virtual machine at VirtualBox, VMware, Docker or Kubernetes
@@ -153,11 +152,11 @@ Horizontal Bar
 ## Basic syntax
 
 ``` sh
-stratum [place:action:what] [--parameter:value]
+stratum [--option:value]... [:place]
 ```
-or alias _"st"_ for _"stratum"_
+or alias _"str"_ for _"stratum"_
 ``` sh
-st [place:action:what] [-p1:value] [-p2:value] [-pn:value]
+str [--option:value]... [:place]
 ```
 where [_place_](#️⃣-allowed-places) can be an specific system command or environment e.g. crontab, shell, xterminal, web_browser, service etc.  
 in other words,
@@ -169,28 +168,30 @@ _stratum_ command runs specific [_action_](#️⃣-allowed-actions) in specific 
 
 
 ``` bash
-st :action [-p] ['/path/file'] # runs on default place, ie. tty1
+st --path='/path/file' # runs on default place, ie. tty1
 #or
-st place:action:what [-p] ['/path/file'] ['database.table']
+st [-p='/path/file']
 
 ### EXAMPLES ###
-stratum cron:on:/path/script.sh --time:1240 '' # switch cron task at 12:40 every day
-stratum cron:off '/path/script.sh' #disable all crontab task with '/path/script.sh'
-stratum cron:off # switch off all, user's cron tasks
-stratum shell: --mem:free # return free memory, or
-st --mem:free (or st -m:free)
-stratum db:create 'database_01.table1' # create 'database_01' with 'table1' in default\
+stratum --action=on --path=/path/to/script.sh --time=12:40 :cron # switch cron task at 12:40 every day
+stratum --action=disable --path=/path/to/script.sh :cron #disable all crontab task with '/path/script.sh'
+stratum --action=off :cron # switch off all, user's cron tasks
+stratum --mem=percent # return used memory in percent
+stratum --mem=usage # return used memory in percent
+stratum --mem=free # return free memory, or st --mem:free (or st -m:free)
+stratum --action=create --table='database_01.table1' # create 'table1' in 'database_01' in default\
  database engine
-st db:delete 'database_01.table1'
-st db:insert 'database_01.table1' --data:SQLsyntax
+st --action=delete --table='database_01.table1'
+st --action=insert --table='database_01.table1' --data="SQL syntax"
 
-st browser:open:https://www.stratumos.com #open default web browser in default\
- (or last seen) desktop display and run website
+st --action=open --url="https://www.stratumos.com" :0 #open default web browser in DISPLAY :0 \
+ (or last seen)
 st xterm:run:htop
 st xterm:clear
-st x:reset
-st openbox:status
-st tint2:refresh
+st --x:tty1 # reset X server in tty1
+st --r:0 # restart all windows in DISPLAY :0
+st --status :openbox
+st --refresh :tint2
 
 stratum aliases: "st" "str" "sos"
 st ...
@@ -213,8 +214,9 @@ tint2 #tint2 bar
 ###### [#️⃣](#️⃣-allowed-actions) Allowed _actions_
 
 ``` bash
-on|start|run #
-off|stop #
+--action=
+on|start|run|open #
+off|stop|close #
 status #
 delete #
 create #
@@ -226,41 +228,16 @@ restart #
 reload #
 ```
 
-###### [#️⃣](#️⃣-allowed-what-things) Allowed _what_ things
+###### [#️⃣](#️⃣-allowed-parameters) Allowed _values_ in _option_
 
 ```
-screen # installed program
-/path/to/script
+--time= #e.g. 14:25, default 00:00 UCT
+--date #e.g. 25.10.2019, default _now_ UCT
 ```
 
-###### [#️⃣](#️⃣-allowed-parameters) Allowed _parameters_
+###### [#️⃣](#️⃣-default-parameters-in-stratumconf-file) or _.stratum.conf_ file
 
-```
---time #e.g. :14:25, default 00:00 UCT
---date #e.g. :25.10.2019, default _now_
-```
-
-###### [#️⃣](#️⃣-default-parameters-in-stratumjson-file) default parameters in _stratum.json_ file
-
-``` json
-{
-  place="browser"
-  action="open"
-  what="google.com"
-  display=":0"
-  db_engine="sqlite3"
-  browser="chrome"
-  web_browser="chrome"
-  terminal="term"
-  xterminal="xterm"
-  shell="bash"
-  python="3.2"
-}
-```
-
-###### [#️⃣](#️⃣-or-stratumconf-file) or _stratum.conf_ file
-
-```
+``` bash
  display=":0"
  db_engine="sqlite3"
  web_browser="chrome"
@@ -275,12 +252,12 @@ screen # installed program
 # Advanced syntax
 
 ``` sh
-stratum [place:action:what] [--parameter:value] ['/path/file'] ['/path/file2'] [--parameter:value] :99
-# where
-# :99 - display 99
+stratum [--option=value]... [:place]
 ```
 ``` sh
-st action:place -p :99
+st --action=start :99
+# where
+# :99 - DISPLAY :99
 ```
 [🔝 back to top](#table-of-content)
 
