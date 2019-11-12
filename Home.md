@@ -60,7 +60,7 @@
 └⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
 ⭐️
 # 5. Installation  
-* Download from [website]
+* Download from [website] or clone from github and run _stratum_ file
 ``` bash
 wget stratumos.com/stratum && chmod +x ./stratum && ./stratum --init
 ```
