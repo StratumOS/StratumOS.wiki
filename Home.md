@@ -55,9 +55,17 @@
 * full support for automatic processes
 * full support for high standard encrypted internet connection,
 
-┌―――┐   ┌――┐         ┌―――――┐  
-│ User  │---│  UI   │----│ StratumOS │  
-└⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
+```
+ ________              ______________             _____________  
+|        |            |              |           |             |  
+|        |            |              |           |             |  
+|  User  | ---------> |   website    | --------> |  StratumOS  |  
+|        |            |  /phone App  |           |             |  
+|________|            |______________|           |_____________|  
+```
+
+```  
+```
 ⭐️
 # 5. Installation  
 * Download from [website] or clone from github and run _stratum_ file
